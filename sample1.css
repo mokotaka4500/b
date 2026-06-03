@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+body {
+  background: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+
+/* スマホフレーム */
+.phone {
+  width: 390px;
+  min-height: 844px;
+  background: white;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  overflow: hidden;
+  position: relative;
+}
+
+
+/* ヘッダー */
+.header {
+  padding: 24px 20px 10px;
+}
+
+
+.header h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+
+.task-count {
+  color: #666;
+  font-size: 14px;
+}
+
+
+/* 検索バー */
+#search {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+
+/* メイン */
+.content {
+  padding: 20px;
+  padding-bottom: 120px;
+}
+
+
+/* セクションタイトル */
+.section-title {
+  font-size: 18px;
+  margin-bottom: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+
+.long-title {
+  margin-top: 32px;
+}
+
+
+/* タスクカード */
+.task-card {
+  background: white;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: 18px;
+
+
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+
+/* 長期タスク */
+.long-task {
+  border-left: 5px solid #6c63ff;
+}
+
+
+/* タスク情報 */
+.task-info {
+  flex: 1;
+}
+
+
+.task-title {
+  font-weight: bold;
+  font-size: 16px;
+  color: #222;
+}
+
+
+.task-detail {
+  font-size: 13px;
+  color: #666;
+  margin-top: 4px;
+}
+
+
+/* 優先度 */
+.priority {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #eee;
+  font-size: 11px;
+  color: #555;
+}
+
+
+/* 完了状態 */
+.completed {
+  opacity: 0.5;
+  text-decoration: line-through;
+}
+
+
+/* 完了エリア */
+.completed-area {
+  margin-top: 40px;
+}
+
+
+.toggle-completed {
+  font-size: 15px;
+  color: #555;
+  cursor: pointer;
+}
+
+
+/* FAB（＋ボタン） */
+.fab {
+  position: fixed;
+  bottom: 30px;
+  right: calc(50% - 170px);
+
+
+  width: 64px;
+  height: 64px;
+
+
+  border: none;
+  border-radius: 50%;
+
+
+  background: #6c63ff;
+  color: white;
+  font-size: 36px;
+
+
+  box-shadow: 0 8px 20px rgba(108, 99, 255, 0.4);
+}
+
+
+/* 優先度カラー */
+.high { border-left: 5px solid red; }
+.mid { border-left: 5px solid orange; }
+.low { border-left: 5px solid blue; }
